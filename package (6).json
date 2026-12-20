@@ -1,0 +1,19 @@
+{
+  "name": "da3m-support",
+  "version": "16.1.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-api.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2",
+    "mongodb": "^6.19.0",
+    "express": "^4.21.2"
+  },
+  "description": "Da3m Support V16 - public multi-server AI ticket bot with web dashboard API, Gemini/OpenAI/Groq fallback, transcripts and anti-spam",
+  "engines": {
+    "node": ">=20"
+  }
+}
